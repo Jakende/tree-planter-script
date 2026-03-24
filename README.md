@@ -57,7 +57,7 @@ pip install -r requirements.txt
 
 1. Programm starten:
 ```bash
-python "Erstellung Baumraster_Mischung_Forma.py"
+python tree_planter.py
 ```
 
 2. **Eingabeparameter festlegen**:
